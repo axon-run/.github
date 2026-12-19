@@ -1,4 +1,4 @@
-![AXON banner](./header.png)
+![AXON banner](https://github.com/moocss/moocss/blob/master/images/header.png)
 
 [AXON](https://github.com/axon-run) A Powerful Collection Of Kit.
 
