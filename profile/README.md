@@ -1,4 +1,4 @@
-![AXON Rust ecosystem banner](./header-rust.png)
+![AXON Rust ecosystem banner](./header-axon.png)
 
 [AXON](https://github.com/axon-run) A Powerful Collection Of Kit.
 
