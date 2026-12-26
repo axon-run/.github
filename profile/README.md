@@ -1,6 +1,6 @@
 ![AXON Rust ecosystem banner](./header-axon.png)
 
-[AXON](https://github.com/axon-run) A Powerful Collection Of Kit.
+[AXON](https://github.com/axon-run) A Powerful Collection of Core Rust Kits.
 
 | Kit | Description |
 | --- | --- |
